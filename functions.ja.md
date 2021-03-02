@@ -2,7 +2,11 @@
 
 これらの関数は `src/kenall.php` に実装されています。
 
-### `function find(string $postal_code): AddressResolverResponse`
+## find()
+
+```php
+function find(string $postal_code): AddressResolverResponse
+```
 
 難しいことを考えずに郵便番号検索したいひと向けの関数です。
 
@@ -10,7 +14,11 @@
 
 引数の `string $postal_code` は文字列型で7桁の数字である必要があります。
 
-### `function create_client(string $api_key): KenallClient`
+## create_client()
+
+```php
+function create_client(string $api_key): KenallClient
+```
 
 APIクライアントのインスタンスを取得し、オブジェクト指向的に操作したい人向けの関数です。
 
